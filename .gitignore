@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyc
+.cache/
+artifacts/
+.runtime/
+.ollama/
+*.gguf
+*.log
+*.tmp
+data/training_10k_pairs.json
+*.zip
